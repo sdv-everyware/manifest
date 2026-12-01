@@ -28,6 +28,7 @@
     <linkfile src="AGENTS.md" dest="CLAUDE.md" />
   </project>
   <project path="vendor/sdv-everyware/ui-lib" name="ui-lib" remote="everyware" revision="main" />
+  <project path="vendor/sdv-everyware/perf-overlay" name="perf-overlay" remote="everyware" revision="main" />
   <project path="vendor/sdv-everyware/dnsproxyd" name="dnsproxyd" remote="everyware" revision="main" />
   <project path="vendor/sdv-everyware/third_party/rust" name="third_party-rust" remote="everyware" revision="main" />
   <project path="vendor/sdv-everyware/third_party/chrony" name="third_party-chrony" remote="everyware" revision="main" />
