@@ -1,13 +1,13 @@
 # SDV EveryWare: the manifest
 
 The local manifest that lays the repositories of SDV EveryWare over the public AOSP tree. One
-branch per AOSP release: this one, `everyware-17.0.0_r1`, is for the tag `android-17.0.0_r1`.
+branch per AOSP release: this one, `everyware-17.0.0_r2`, is for the tag `android-17.0.0_r2`.
 
 ```bash
 # WHAT: the AOSP tree at the release tag, our repositories on top, the sync
 mkdir everyware && cd everyware
-repo init -u https://android.googlesource.com/platform/manifest -b android-17.0.0_r1
-git clone -b everyware-17.0.0_r1 https://github.com/sdv-everyware/manifest .repo/local_manifests
+repo init -u https://android.googlesource.com/platform/manifest -b android-17.0.0_r2
+git clone -b everyware-17.0.0_r2 https://github.com/sdv-everyware/manifest .repo/local_manifests
 repo sync -c -j8
 ```
 
@@ -46,8 +46,7 @@ What the manifest does:
 
 | | |
 |---|---|
-| `super-harry`, `dragonboard` | take the place of AOSP's `packages/services/display_safety` and `device/linaro/dragonboard` (`remove-project`, then our fork at its branch `everyware-17.0.0_r1`) |
-| `libffi`, `wayland`, `wayland-protocols` | take the place of AOSP's `external/libffi`, `external/wayland` and `external/wayland-protocols`: one commit each in `Android.bp` (`product_available`, any APEX, `min_sdk_version`), so that harry's Wayland zones link them into an app's vendor APEX. No source of the libraries is changed |
+| `super-harry`, `dragonboard` | take the place of AOSP's `packages/services/display_safety` and `device/linaro/dragonboard` (`remove-project`, then our fork at its branch `everyware-17.0.0_r2`) |
 | `device-rb3`, `device-cf`, `device-rpi5` | the products: `sdv_media_db845c` (Qualcomm RB3), `sdv_media_everyware_cf` (the Cuttlefish emulator), `sdv_media_rpi5` (Raspberry Pi 5) |
 | `everyware`, `ui-lib`, `dnsproxyd`, `third_party-rust`, `third_party-chrony` | under `vendor/sdv-everyware/` |
 | `AGENTS.md`, `CLAUDE.md` at the tree's top | links to `everyware`'s `AGENTS.md`, the guide for coding agents (`linkfile`, as AOSP links `Android.bp` from `build/soong`): an agent opened on the tree reads it first and finds the skills |
