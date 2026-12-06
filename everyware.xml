@@ -18,25 +18,25 @@
   <project path="external/wayland-protocols" name="wayland-protocols" remote="everyware" revision="everyware-17.0.0_r1" groups="pdk" />
 
   <!-- our own repositories -->
-  <project path="device/rb3/sdv_media_db845c" name="device-rb3" remote="everyware" revision="main" />
-  <project path="device/cf-everyware/sdv_media_everyware_cf" name="device-cf" remote="everyware" revision="main" />
-  <project path="device/rpi5/sdv_media_rpi5" name="device-rpi5" remote="everyware" revision="main" />
+  <project path="device/rb3/sdv_media_db845c" name="device-rb3" remote="everyware" revision="everyware-17.0.0_r1" />
+  <project path="device/cf-everyware/sdv_media_everyware_cf" name="device-cf" remote="everyware" revision="everyware-17.0.0_r1" />
+  <project path="device/rpi5/sdv_media_rpi5" name="device-rpi5" remote="everyware" revision="everyware-17.0.0_r1" />
   <!-- the guide for coding agents at the tree's top, where an agent opened on the tree looks:
        AGENTS.md for every agent that reads the open standard, CLAUDE.md for Claude Code -->
-  <project path="vendor/sdv-everyware/everyware" name="everyware" remote="everyware" revision="main">
+  <project path="vendor/sdv-everyware/everyware" name="everyware" remote="everyware" revision="everyware-17.0.0_r1">
     <linkfile src="AGENTS.md" dest="AGENTS.md" />
     <linkfile src="AGENTS.md" dest="CLAUDE.md" />
   </project>
-  <project path="vendor/sdv-everyware/ui-lib" name="ui-lib" remote="everyware" revision="main" />
-  <project path="vendor/sdv-everyware/perf-overlay" name="perf-overlay" remote="everyware" revision="main" />
-  <project path="vendor/sdv-everyware/dnsproxyd" name="dnsproxyd" remote="everyware" revision="main" />
-  <project path="vendor/sdv-everyware/third_party/rust" name="third_party-rust" remote="everyware" revision="main" />
-  <project path="vendor/sdv-everyware/third_party/chrony" name="third_party-chrony" remote="everyware" revision="main" />
-  <project path="packages/services/display_safety/utils/template-app" name="template-app" remote="everyware" revision="main" />
-  <project path="packages/services/display_safety/utils/smarthome-app" name="smarthome-app" remote="everyware" revision="main" />
-  <project path="packages/services/display_safety/utils/tv-app" name="tv-app" remote="everyware" revision="main" />
-  <project path="packages/services/display_safety/utils/hub-app" name="hub-app" remote="everyware" revision="main" />
-  <project path="packages/services/display_safety/utils/pairs-app" name="pairs-app" remote="everyware" revision="main" />
-  <project path="packages/services/display_safety/utils/camera-app" name="camera-app" remote="everyware" revision="main" />
-  <project path="packages/services/display_safety/utils/doom-app" name="doom-app" remote="everyware" revision="main" />
+  <project path="vendor/sdv-everyware/ui-lib" name="ui-lib" remote="everyware" revision="everyware-17.0.0_r1" />
+  <project path="vendor/sdv-everyware/perf-overlay" name="perf-overlay" remote="everyware" revision="everyware-17.0.0_r1" />
+  <project path="vendor/sdv-everyware/dnsproxyd" name="dnsproxyd" remote="everyware" revision="everyware-17.0.0_r1" />
+  <project path="vendor/sdv-everyware/third_party/rust" name="third_party-rust" remote="everyware" revision="everyware-17.0.0_r1" />
+  <project path="vendor/sdv-everyware/third_party/chrony" name="third_party-chrony" remote="everyware" revision="everyware-17.0.0_r1" />
+  <project path="packages/services/display_safety/utils/template-app" name="template-app" remote="everyware" revision="everyware-17.0.0_r1" />
+  <project path="packages/services/display_safety/utils/smarthome-app" name="smarthome-app" remote="everyware" revision="everyware-17.0.0_r1" />
+  <project path="packages/services/display_safety/utils/tv-app" name="tv-app" remote="everyware" revision="everyware-17.0.0_r1" />
+  <project path="packages/services/display_safety/utils/hub-app" name="hub-app" remote="everyware" revision="everyware-17.0.0_r1" />
+  <project path="packages/services/display_safety/utils/pairs-app" name="pairs-app" remote="everyware" revision="everyware-17.0.0_r1" />
+  <project path="packages/services/display_safety/utils/camera-app" name="camera-app" remote="everyware" revision="everyware-17.0.0_r1" />
+  <project path="packages/services/display_safety/utils/doom-app" name="doom-app" remote="everyware" revision="everyware-17.0.0_r1" />
 </manifest>
