@@ -57,5 +57,9 @@ The design tools take DesignCompose's importer from
 [`automotive-design-compose`](https://github.com/sdv-everyware/automotive-design-compose)
 (branch `everyware`) with cargo; it is not in the tree.
 
+Every repository is taken at its branch `everyware-17.0.0_r1`: the forks carry our commits on
+Google's release, our own repositories are kept there as they build on this release, while
+their `main` follows the newest one.
+
 A new AOSP release: a new branch here, named after its tag, pointing the forks at their
 branches for that release.
