@@ -7,6 +7,12 @@
   <!-- Google's repositories we carry our commits on: the forks take their place -->
   <remove-project name="platform/packages/services/display_safety" />
   <project path="packages/services/display_safety" name="super-harry" remote="everyware" revision="everyware-17.0.0_r2" groups="swcar,pdk" />
+  <remove-project name="platform/external/wayland" />
+  <project path="external/wayland" name="wayland" remote="everyware" revision="everyware-17.0.0_r2" groups="pdk" />
+  <remove-project name="platform/external/wayland-protocols" />
+  <project path="external/wayland-protocols" name="wayland-protocols" remote="everyware" revision="everyware-17.0.0_r2" groups="pdk" />
+  <remove-project name="platform/external/libffi" />
+  <project path="external/libffi" name="libffi" remote="everyware" revision="everyware-17.0.0_r2" groups="pdk" />
   <remove-project name="device/linaro/dragonboard" />
   <project path="device/linaro/dragonboard" name="dragonboard" remote="everyware" revision="everyware-17.0.0_r2" groups="device,dragonboard,pdk" />
 
